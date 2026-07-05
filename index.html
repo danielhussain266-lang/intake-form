@@ -438,10 +438,10 @@
   <h1>Welcome — let's build your website</h1>
   <p>Fill this in before we start your build. The more detail you give us, the less back-and-forth we need. Takes about 10–15 minutes.</p>
   <div class="intro-steps">
-    <span class="intro-step"><span class="step-num">1</span> Your business details</span>
-    <span class="intro-step"><span class="step-num">2</span> Services &amp; hours</span>
-    <span class="intro-step"><span class="step-num">3</span> Photos &amp; logo</span>
-    <span class="intro-step"><span class="step-num">4</span> Submit</span>
+    <span class="intro-step"><span class="step-num">1</span> Business &amp; contact details</span>
+    <span class="intro-step"><span class="step-num">2</span> Services, hours &amp; reviews</span>
+    <span class="intro-step"><span class="step-num">3</span> Online presence &amp; photos</span>
+    <span class="intro-step"><span class="step-num">4</span> Package &amp; submit</span>
   </div>
 </div>
 
@@ -538,6 +538,29 @@
               <span class="hint">Leave blank if you don't have one yet</span>
             </label>
             <input type="text" id="domain" name="domain" placeholder="e.g. smithsdriveways.co.uk" />
+          </div>
+        </div>
+        <div class="fg">
+          <label for="domain-preference">No domain yet? Any preference for your web address?
+            <span class="hint">e.g. rugbydriveways.co.uk — we'll register it for you. Leave blank if you have no preference.</span>
+          </label>
+          <input type="text" id="domain-preference" name="domain_preference" placeholder="e.g. smithsdriveways.co.uk" />
+        </div>
+        <div class="section-divider"></div>
+        <div class="fg">
+          <label for="address-street">Business Address
+            <span class="hint">Used for your Google listing and contact page. Home-based trades can give just town + postcode.</span>
+          </label>
+          <input type="text" id="address-street" name="address_street" placeholder="e.g. 14 High Street (or leave blank if home-based)" />
+        </div>
+        <div class="fg-row cols-2">
+          <div class="fg">
+            <label for="address-town">Town / City <span class="req">*</span></label>
+            <input type="text" id="address-town" name="address_town" required placeholder="e.g. Rugby" />
+          </div>
+          <div class="fg">
+            <label for="address-postcode">Postcode <span class="req">*</span></label>
+            <input type="text" id="address-postcode" name="address_postcode" required placeholder="e.g. CV21 3AA" />
           </div>
         </div>
       </div>
@@ -689,9 +712,9 @@
         </div>
         <div class="fg">
           <label for="photos-notes">Photo Notes (optional)
-            <span class="hint">Anything we should know about the photos — which ones are before vs after, which jobs are which, etc.</span>
+            <span class="hint">For each job: location, type of work, how many days it took, rough price. This populates the portfolio cards. e.g. "job1 = Hillmorton, tarmac driveway, 3 days, ~£3k"</span>
           </label>
-          <textarea id="photos-notes" name="photos_notes" style="min-height:70px;" placeholder="e.g. Files starting 'tarmac-' are before shots. The patio photos are from two different jobs."></textarea>
+          <textarea id="photos-notes" name="photos_notes" style="min-height:90px;" placeholder="e.g. job1 = Hillmorton, tarmac driveway, 3 days, ~£3k&#10;job2 = Rugby, block paving patio, 2 days, ~£2k&#10;Files starting 'before-' are before shots."></textarea>
         </div>
       </div>
     </div>
@@ -754,6 +777,7 @@
     <div class="submit-area" id="submit-area">
       <h2>Ready to send?</h2>
       <p>We'll review everything and be in touch within 1 working day to confirm your start date.</p>
+      <p style="font-size:.82rem;color:var(--muted);margin-bottom:1rem;">We only use this information to build and manage your website.</p>
       <button type="submit" class="btn-submit" id="submit-btn">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
         Send Intake Form
